@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-export default function trashBin() {
+export default function TrashBin() {
   const [deletedRecords, setDeletedRecords] = useState([]);
 
   useEffect(() => {
