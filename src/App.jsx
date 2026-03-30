@@ -2,7 +2,7 @@ import { BrowserRouter as AppRouter, Routes, Route } from "react-router-dom";
 import TopNav from "./components/TopNav";
 import AddUser from "./pages/AddUser";
 import UserList from "./pages/UserList";
-import trashBin from "./pages/trashBin";
+import trashBin from "./pages/TrashBin";
 
 export default function App() {
   return (
@@ -11,7 +11,7 @@ export default function App() {
       <Routes>
         <Route path="/add" element={<AddUser />} />
         <Route path="/users" element={<UserList />} />
-        <Route path="/trash" element={<trashBin />} />
+        <Route path="/trash" element={<TrashBin />} />
         <Route
           path="/"
           element={
