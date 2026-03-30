@@ -2,7 +2,7 @@ import { BrowserRouter as AppRouter, Routes, Route } from "react-router-dom";
 import TopNav from "./components/TopNav";
 import AddUser from "./pages/AddUser";
 import UserList from "./pages/UserList";
-import trashBin from "./pages/TrashBin";
+import TrashBin from "./pages/TrashBin";
 
 export default function App() {
   return (
